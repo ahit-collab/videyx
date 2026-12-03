@@ -1,0 +1,8 @@
+{
+  "name": "X-VIDEY - Streaming Film & Drama",
+  "description": "Platform nonton film dan drama streaming gratis",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
